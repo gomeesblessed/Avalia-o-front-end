@@ -1,0 +1,17 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+
+.header {
+  padding: 0px;
+  text-align: center;
+  background: #dee4e2;
+  color: rgb(125, 0, 209);
+  font-size: 20px;
+}
+
+
+.content {padding:20px;
+}
