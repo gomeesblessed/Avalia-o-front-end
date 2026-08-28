@@ -4,14 +4,40 @@ body {
 }
 
 
-.header {
-  padding: 0px;
-  text-align: center;
-  background: #dee4e2;
-  color: rgb(0, 0, 0);
-  font-size: 20px;
+header {
+    display: flex;
+    padding: 3px;
+    background-color: rgb(228, 224, 224);
+    color: rgb(104, 4, 150);
+    gap: 5px;
+    font-size: 35px;
+    align-items: center;
+}   
+
+img{
+width: 70px;
+border-radius: 10px;
+box-shadow: 8px 8px 8px rgb(rgb(0, 0, 0));
+margin: 10px;
+
 }
 
+button{
+width: 130px;
+height: 40px;  
+background-color: hwb(273 0% 0%);
+box-shadow: 10px 10px 10px rgb( rgb(252, 252, 255));
+border-radius: 25px;
+font-size: 15px;
+font-weight: bold;
+font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif'
 
-.content {padding:20px;
+
+
 }
+
+a {
+    font-size: 20px;
+    text-decoration: none;
+    color: rgb(132, 0, 255);
+  }
