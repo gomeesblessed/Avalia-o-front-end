@@ -52,6 +52,26 @@ width: 10px;
 
 }
 
-p{
+h4{
     color: rgb(254, 255, 254);
+    text-align: left;
+    padding-left: 170px;
+    padding-top: 300px;
+
 }   
+
+h1{
+color: rgb(254, 255, 254);
+    text-align: left;
+    padding-left: 170px;
+    padding-top: 3px;
+     font-size: 65px;
+}
+
+h2{
+color: rgb(127, 171, 207);
+    text-align: left;
+    padding-left: 170px;
+    padding-top: 3px;
+     font-size: 65px;
+}
