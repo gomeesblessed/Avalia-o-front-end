@@ -1,7 +1,10 @@
 body {
   font-family: Arial;
-  margin: 0;
-}
+  margin: 0;    
+  background-image: url(../IMG/hero-banner-imersaber.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+    }
 
 
 header {
@@ -15,18 +18,17 @@ header {
 }   
 
 img{
-width: 70px;
+width:80px;
 border-radius: 10px;
 box-shadow: 8px 8px 8px rgb(rgb(0, 0, 0));
 margin: 10px;
-
 }
 
 button{
 width: 130px;
 height: 40px;  
-background-color: hwb(273 0% 0%);
-box-shadow: 10px 10px 10px rgb( rgb(252, 252, 255));
+background-color: hwb(273 2% 47%);
+box-shadow: 10px 10px 10px rgb( rgb(0, 0, 0));
 border-radius: 25px;
 font-size: 15px;
 font-weight: bold;
@@ -39,5 +41,17 @@ font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida San
 a {
     font-size: 20px;
     text-decoration: none;
-    color: rgb(132, 0, 255);
+    color: rgb(66, 4, 117);
   }
+
+  .container-Imagem{
+display: flex;
+justify-content:center;
+padding-top:300px;
+width: 10px;
+
+}
+
+p{
+    color: rgb(254, 255, 254);
+}   
